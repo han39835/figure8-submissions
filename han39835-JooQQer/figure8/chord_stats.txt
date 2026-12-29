@@ -1,7 +1,7 @@
 chord: 36 plates x 4096 floats
 global: min=-4337.70 max=22076.27
-cycle: d7723221
-right: 00c04c43
+cycle: 575f3221
+right: 00602999
 
 per-plate ranges:
   plate  0: -4337.70..22076.27
