@@ -17,7 +17,7 @@ cycle.txt written (4 bytes)
 LEAVEN: delta=0 (max==min, no signal)
 GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
 GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
-Using: AMD Radeon RX 7600 (RADV NAVI33) (PLASTIC)
+Using: AMD Radeon RX 6600 XT (RADV NAVI23) (PLASTIC)
 device ok
 plate ok
 chord: 147456 px
@@ -92,6 +92,7 @@ FIXED POINT (1-cycle). Holding.
 cycle.txt written (4 bytes)
 LEAVEN: delta=0 (max==min, no signal)
 GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
 Using: AMD Radeon RX 6600 XT (RADV NAVI23) (PLASTIC)
 device ok
 plate ok
@@ -190,7 +191,7 @@ cycle.txt written (4 bytes)
 LEAVEN: delta=0 (max==min, no signal)
 GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
 GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
-Using: AMD Radeon RX 7600 (RADV NAVI33) (PLASTIC)
+Using: AMD Radeon RX 6600 XT (RADV NAVI23) (PLASTIC)
 device ok
 plate ok
 chord: 147456 px
@@ -264,6 +265,7 @@ FIXED POINT (1-cycle). Holding.
 cycle.txt written (4 bytes)
 LEAVEN: delta=0 (max==min, no signal)
 GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
 Using: AMD Radeon RX 6600 XT (RADV NAVI23) (PLASTIC)
 device ok
 plate ok
@@ -361,7 +363,7 @@ cycle.txt written (4 bytes)
 LEAVEN: delta=0 (max==min, no signal)
 GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
 GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
-Using: AMD Radeon RX 7600 (RADV NAVI33) (PLASTIC)
+Using: AMD Radeon RX 6600 XT (RADV NAVI23) (PLASTIC)
 device ok
 plate ok
 chord: 147456 px
@@ -434,6 +436,7 @@ FIXED POINT (1-cycle). Holding.
 cycle.txt written (4 bytes)
 LEAVEN: delta=0 (max==min, no signal)
 GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
 Using: AMD Radeon RX 6600 XT (RADV NAVI23) (PLASTIC)
 device ok
 plate ok
