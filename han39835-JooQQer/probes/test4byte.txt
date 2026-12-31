@@ -1,0 +1,629 @@
+=== GENERATE PLATE ===
+=== TRAJECTORY: 7600 (38 cycles) ===
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x07c59000)
+RIGHT 4B: 0x07c59000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x1eaba000)
+RIGHT 4B: 0x1eaba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 140050432.00000000 (bits: 0x4d059000)
+RIGHT 4B: 0x4d059000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -2858359420623422609506038229235662848.00000000 (bits: 0xfc09a000)
+RIGHT 4B: 0xfc09a000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 10088063165309911040.00000000 (bits: 0x5f0c0000)
+RIGHT 4B: 0x5f0c0000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x8ba9d000)
+RIGHT 4B: 0x8ba9d000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000252 (bits: 0x36295000)
+RIGHT 4B: 0x36295000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 884211712.00000000 (bits: 0x4e52d000)
+RIGHT 4B: 0x4e52d000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -15294464.00000000 (bits: 0xcb696000)
+RIGHT 4B: 0xcb696000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x20a95000)
+RIGHT 4B: 0x20a95000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x04459000)
+RIGHT 4B: 0x04459000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 4424857394448857565233152.00000000 (bits: 0x686a4000)
+RIGHT 4B: 0x686a4000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x9e060000)
+RIGHT 4B: 0x9e060000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 11110711296.00000000 (bits: 0x50259000)
+RIGHT 4B: 0x50259000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000067 (bits: 0x3533b000)
+RIGHT 4B: 0x3533b000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -168947383291144427165188096.00000000 (bits: 0xeb0bc000)
+RIGHT 4B: 0xeb0bc000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -2.18554688 (bits: 0xc00be000)
+RIGHT 4B: 0xc00be000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 1260444945710317568.00000000 (bits: 0x5d8bf000)
+RIGHT 4B: 0x5d8bf000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: nan (bits: 0x7fcea000)
+RIGHT 4B: 0x7fcea000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00203800 (bits: 0xbb059000)
+RIGHT 4B: 0xbb059000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x17298000)
+RIGHT 4B: 0x17298000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x0ea9c000)
+RIGHT 4B: 0x0ea9c000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -12077035719491584.00000000 (bits: 0xda2ba000)
+RIGHT 4B: 0xda2ba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 201.75000000 (bits: 0x4349c000)
+RIGHT 4B: 0x4349c000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -264320361954788568964880578759360512.00000000 (bits: 0xfa4ba000)
+RIGHT 4B: 0xfa4ba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -68.71875000 (bits: 0xc2897000)
+RIGHT 4B: 0xc2897000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x17059000)
+RIGHT 4B: 0x17059000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 8514055095543922688.00000000 (bits: 0x5eec5000)
+RIGHT 4B: 0x5eec5000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -287965184.00000000 (bits: 0xcd895000)
+RIGHT 4B: 0xcd895000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00621414 (bits: 0xbbcba000)
+RIGHT 4B: 0xbbcba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -117536.00000000 (bits: 0xc7e59000)
+RIGHT 4B: 0xc7e59000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x236e0000)
+RIGHT 4B: 0x236e0000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.16540527 (bits: 0x3e296000)
+RIGHT 4B: 0x3e296000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0xaee59000)
+RIGHT 4B: 0xaee59000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 2073129174171648.00000000 (bits: 0x58ebb000)
+RIGHT 4B: 0x58ebb000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x0fa96000)
+RIGHT 4B: 0x0fa96000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x86abd000)
+RIGHT 4B: 0x86abd000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x97099000)
+RIGHT 4B: 0x97099000
+=== TRAJECTORY: 6600 (38 cycles) ===
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.01717377 (bits: 0x3c8cb000)
+RIGHT 4B: 0x3c8cb000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -403494379114725376.00000000 (bits: 0xdcb33000)
+RIGHT 4B: 0xdcb33000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00150728 (bits: 0xbac59000)
+RIGHT 4B: 0xbac59000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 4564284924845197073553071013888.00000000 (bits: 0x72667000)
+RIGHT 4B: 0x72667000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x96296000)
+RIGHT 4B: 0x96296000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000031 (bits: 0x34a59000)
+RIGHT 4B: 0x34a59000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 14672727585973075968.00000000 (bits: 0x5f4ba000)
+RIGHT 4B: 0x5f4ba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0xa5b35000)
+RIGHT 4B: 0xa5b35000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 744644249911296.00000000 (bits: 0x58295000)
+RIGHT 4B: 0x58295000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x02699000)
+RIGHT 4B: 0x02699000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x31459000)
+RIGHT 4B: 0x31459000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 331.12500000 (bits: 0x43a59000)
+RIGHT 4B: 0x43a59000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -104416.00000000 (bits: 0xc7cbf000)
+RIGHT 4B: 0xc7cbf000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 55938885686871307029246519046832128.00000000 (bits: 0x792c6000)
+RIGHT 4B: 0x792c6000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x9dc99000)
+RIGHT 4B: 0x9dc99000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -17633316447035255227940864.00000000 (bits: 0xe9696000)
+RIGHT 4B: 0xe9696000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -118924367247881692003862487924457078784.00000000 (bits: 0xfeb2f000)
+RIGHT 4B: 0xfeb2f000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x85ec5000)
+RIGHT 4B: 0x85ec5000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00001673 (bits: 0x378c5000)
+RIGHT 4B: 0x378c5000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00131035 (bits: 0x3aabc000)
+RIGHT 4B: 0x3aabc000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 86687018646007239391950551996432384.00000000 (bits: 0x79859000)
+RIGHT 4B: 0x79859000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x95c95000)
+RIGHT 4B: 0x95c95000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 9624192403690749952.00000000 (bits: 0x5f059000)
+RIGHT 4B: 0x5f059000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -1474247524352.00000000 (bits: 0xd3aba000)
+RIGHT 4B: 0xd3aba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 64689794692896831645128635449344.00000000 (bits: 0x744c2000)
+RIGHT 4B: 0x744c2000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x8ae96000)
+RIGHT 4B: 0x8ae96000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 2220192267722266479347892224.00000000 (bits: 0x6ce59000)
+RIGHT 4B: 0x6ce59000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x982c5000)
+RIGHT 4B: 0x982c5000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x1d6ba000)
+RIGHT 4B: 0x1d6ba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0xace95000)
+RIGHT 4B: 0xace95000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x11c98000)
+RIGHT 4B: 0x11c98000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 0.00000000 (bits: 0x1c065000)
+RIGHT 4B: 0x1c065000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -173079491742587229684333805568.00000000 (bits: 0xf00bd000)
+RIGHT 4B: 0xf00bd000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00000000 (bits: 0x842ba000)
+RIGHT 4B: 0x842ba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -179961856.00000000 (bits: 0xcd2ba000)
+RIGHT 4B: 0xcd2ba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 54660169728.00000000 (bits: 0x514ba000)
+RIGHT 4B: 0x514ba000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: 680248051587316461057068761088.00000000 (bits: 0x71096000)
+RIGHT 4B: 0x71096000
+using plate_data.bin
+frame source: 147456 floats
+GPU 0: AMD Radeon RX 6600 XT (RADV NAVI23)
+GPU 1: AMD Radeon RX 7600 (RADV NAVI33)
+Using: AMD Radeon RX 7600 (RADV NAVI33)
+SUM: -0.00007895 (bits: 0xb8a59000)
+RIGHT 4B: 0xb8a59000
+=== COMPARE (38) ===
+Total diffs at 38 cycles: 38
+7600 last 5:
+034 0090e5ae
+035 00b0eb58
+036 0060a90f
+037 00d0ab86
+038 00900997
+
+6600 last 5:
+034 00a02b84
+035 00a02bcd
+036 00a04b51
+037 00600971
+038 0090a5b8
+=== DIVERGENCE AT 38 ===
+1,38c1,38
+< 001 0090c507
+< 002 00a0ab1e
+< 003 0090054d
+< 004 00a009fc
+< 005 00000c5f
+< 006 00d0a98b
+< 007 00502936
+< 008 00d0524e
+< 009 006069cb
+< 010 0050a920
+< 011 00904504
+< 012 00406a68
+< 013 0000069e
+< 014 00902550
+< 015 00b03335
+< 016 00c00beb
+< 017 00e00bc0
+< 018 00f08b5d
+< 019 00a0ce7f
+< 020 009005bb
+< 021 00802917
+< 022 00c0a90e
+< 023 00a02bda
+< 024 00c04943
+< 025 00a04bfa
+< 026 007089c2
+< 027 00900517
+< 028 0050ec5e
+< 029 005089cd
+< 030 00a0cbbb
+< 031 0090e5c7
+< 032 00006e23
+< 033 0060293e
+< 034 0090e5ae
+< 035 00b0eb58
+< 036 0060a90f
+< 037 00d0ab86
+< 038 00900997
+---
+> 001 00b08c3c
+> 002 0030b3dc
+> 003 0090c5ba
+> 004 00706672
+> 005 00602996
+> 006 0090a534
+> 007 00a04b5f
+> 008 0050b3a5
+> 009 00502958
+> 010 00906902
+> 011 00904531
+> 012 0090a543
+> 013 00f0cbc7
+> 014 00602c79
+> 015 0090c99d
+> 016 006069e9
+> 017 00f0b2fe
+> 018 0050ec85
+> 019 00508c37
+> 020 00c0ab3a
+> 021 00908579
+> 022 0050c995
+> 023 0090055f
+> 024 00a0abd3
+> 025 00204c74
+> 026 0060e98a
+> 027 0090e56c
+> 028 00502c98
+> 029 00a06b1d
+> 030 0050e9ac
+> 031 0080c911
+> 032 0050061c
+> 033 00d00bf0
+> 034 00a02b84
+> 035 00a02bcd
+> 036 00a04b51
+> 037 00600971
+> 038 0090a5b8
