@@ -1,3 +1,4 @@
+<pre style='color:#a9b1d6;background-color:#1a1b26;'>
 ~/bin/figure8 master*
 
 
@@ -26,7 +27,8 @@ Writing objects: 100% (8/8), 68.33 KiB | 68.33 MiB/s, done.
 Total 8 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
 remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
 To https://github.com/han39835/figure8-submissions.git
-   e8a6e3e..4abf259  master -> master
+   e8a6e3e..4abf259  master -&gt; master
 han39835-JooQQer/figure8: submitted
 
-~/bin/figure8 master*
+~/bin/figure8 master*</pre>
+
