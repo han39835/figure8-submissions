@@ -1,4 +1,6 @@
 ~/bin/figure8 master*
+
+
 ❯ proof8
 using plate_data.bin
 frame source: 147456 floats
